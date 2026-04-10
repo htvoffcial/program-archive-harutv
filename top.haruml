@@ -1,0 +1,11 @@
+title:トップ
+description:はるはるTVの過去の放送回の情報を検索できます。歴代の番組も、話題のあの番組も！
+<div id="header">
+<h1>aaa</h1>
+</div>
+
+<div id="random-debug">
+</div>
+<script>
+rdbox(10000)
+</script>
